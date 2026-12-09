@@ -84,17 +84,6 @@ vmess://eyJ2IjpudWxsLCJwcyI6IvCfh6/wn4e1IEpQIDEiLCJhZGQiOiIxNjguMTM4LjQzLjc1Iiwi
 vmess://eyJ2IjpudWxsLCJwcyI6IvCfh67wn4e5IElUIDEiLCJhZGQiOiJhdmdvYmVhdC5vcmciLCJwb3J0Ijo0NDMsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiL2xpbmt2d3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJmcCI6bnVsbH0=
 
 socks://Z2ViSFRMRjY6QVBKN1JtWTk@202.155.99.222:62000#new
-
-
-vless://14eccb4f-ca88-4732-b191-d8daacf63448@172.64.155.209:8443?mode=auto&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=sinavm3.soft10.ir#@meliproxyy
-vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?security=reality&encryption=none&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=670ed9f350bd8ee0#@meliproxyy
-vless://ce18d0eb-5c71-41f9-96e5-1632e22456e4@195.123.240.65:443?security=reality&encryption=none&pbk=StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=19296c9f1bf9c7b1#@meliproxyy
-vless://e1eaef08-e4ff-4843-9926-c0c84a034bad@37.221.76.116:2089?security=reality&encryption=none&pbk=oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=deccc6fac1ddb0ff#@meliproxyy
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.20:8443?security=tls&encryption=none&insecure=0&host=matrix.learnpodedu.com&fp=firefox&type=ws&allowInsecure=0&sni=matrix.learnpodedu.com#@meliproxyy
-vless://38a3c008-b730-4b5c-b654-1a5453d24e8e@186.241.113.196:24605?security=reality&encryption=none&pbk=OMw1bo_JwLG61eycCxczLlK4BUViVp4SHcD8eh2Aol4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=4ef4b7e137b38248#@meliproxyy
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&host=st3b6e5.rumedia-cdn.com&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#@meliproxyy
-vless://9a591702-24c7-4abf-9f14-ac59438a64e6@176.114.95.249:443?security=&encryption=mlkem768x25519plus.native.0rtt.nHoPNLMt_oBBrE9YodTzva_TCX4cF2Tz2ReH_jRwqCo&headerType=none&type=tcp#@meliproxyy
-
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.64.138.135:19999#SS44-001
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.128.66.32:19999#SS44-002
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.169:443#SS44-003
